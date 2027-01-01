@@ -3,7 +3,7 @@ const app = express();
 const port = 3000;
 
 app.get('/', (req, res) => {
-  res.send('welcome to fortune cloud');
+  res.send('welcome to my website');
 });
 
 app.listen(port, () => {
