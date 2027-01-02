@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        SERVER_IP      = '10.0.1.0' //target server private ip   
+        SERVER_IP      = '10.0.12.43' //target server private ip   
         SSH_CREDENTIAL = 'target-server-key'
         REPO_URL       = 'https://github.com/tusharthorat260-dot/target-server-pipeline.git'
         BRANCH         = 'main'
